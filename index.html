@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudySphere Dashboard</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f5fb;
+  color: #252747;
+}
+
+header {
+  background: #5146c8;
+  color: white;
+  padding: 25px;
+}
+
+header h1 {
+  margin: 0 0 10px;
+}
+
+main {
+  padding: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  padding: 22px 12px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px #ddd;
+  text-align: center;
+}
+
+.card h2 {
+  font-size: 25px;
+  margin: 8px;
+}
+
+.card p {
+  color: #777;
+}
+
+button {
+  background: #5146c8;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.task {
+  background: white;
+  padding: 15px;
+  margin-top: 12px;
+  border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>StudySphere 📚</h1>
+  <p>Welcome to your student dashboard!</p>
+</header>
+
+<main>
+
+<h2>My Dashboard</h2>
+
+<div class="cards">
+
+<div class="card">
+<h2>📚</h2>
+<h3>Subjects</h3>
+<p>Manage your subjects</p>
+</div>
+
+<div class="card">
+<h2>📝</h2>
+<h3>My Notes</h3>
+<p>Organize your notes</p>
+</div>
+
+<div class="card">
+<h2>📅</h2>
+<h3>Timetable</h3>
+<p>View your schedule</p>
+</div>
+
+<div class="card">
+<h2>✅</h2>
+<h3>Assignments</h3>
+<p>Track your work</p>
+</div>
+
+</div>
+
+<h2>Today's Tasks</h2>
+
+<div class="task">
+<label>
+<input type="checkbox"> Complete AI assignment
+</label>
+</div>
+
+<div class="task">
+<label>
+<input type="checkbox"> Study Python
+</label>
+</div>
+
+<div class="task">
+<label>
+<input type="checkbox"> Revise Chemistry
+</label>
+</div>
+
+<br>
+
+<button onclick="alert('Welcome to StudySphere!')">
+Get Started
+</button>
+
+</main>
+
+</body>
+</html>
